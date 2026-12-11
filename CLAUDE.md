@@ -8,7 +8,7 @@ Jacob Ross's portfolio, served at www.jacobdross.com (`CNAME`; the apex redirect
 
 ## Project memory
 
-Durable facts about this repo (copy conventions, wording limits, decisions) go in this file, by PR, not in auto-memory: auto-memory stays on one machine and never reaches cloud sessions. The site doesn't serve this file, but the repo is public on GitHub, so anything said in confidence stays out.
+Durable facts about this repo (copy conventions, wording limits, decisions) go in this file, by PR. The site doesn't serve this file, but the repo is public on GitHub, so anything said in confidence stays out.
 
 ## Copy conventions
 
